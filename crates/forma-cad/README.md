@@ -1,6 +1,6 @@
 # `forma-cad` — Opt-In Pure-Rust CAD, STEP/NURBS, CNC DFM & Spatial Probing Plugin
 
-`forma-cad` is an optional companion crate, CLI binary, and stdio MCP server for [Forma](../../README.md) (mirroring [`forma-print`](../forma-print/README.md)). It stays **out of `workspace.default-members`**, so core `forma`, `forma-mcp`, and `forma.wasm` keep zero extra binary weight or token overhead unless you opt in.
+`forma-cad` is an optional companion crate, CLI binary, and stdio MCP server for [Forma](../../README.md) (mirroring [`forma-print`](../forma-print/)). It stays **out of `workspace.default-members`**, so core `forma`, `forma-mcp`, and `forma.wasm` keep zero extra binary weight or token overhead unless you opt in.
 
 Core analytic B-Rep STEP AP214 **export** remains built into `forma-core` (`forma eval --out part.step`). `forma-cad` layers the deeper mechanical engineering & interactive CAD workflows on top:
 
